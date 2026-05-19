@@ -1,0 +1,10 @@
+John
+Smith
+Mary
+Jane
+Michael
+Robert
+David
+Anna
+Ivan
+Petrov
